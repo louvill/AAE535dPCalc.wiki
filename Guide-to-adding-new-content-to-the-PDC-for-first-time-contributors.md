@@ -1,3 +1,5 @@
+**THIS GUIDE IS NOT YET HELPFUL - I am working on turning much of the data input into .json, until then this guide is not super useful.**
+
 This guide is meant to provide a quick, accessible overview of how to add specific features to the Pressure Drop Calculator (PDC). It's intended for people who want to add a thing, but don't know where to start. It mostly deals with changing the program's data files, aside from a bit on python programming (not covered in this article).
 
 ## Hey! What if this Calculator had:
